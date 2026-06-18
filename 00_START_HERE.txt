@@ -1,0 +1,179 @@
+╔══════════════════════════════════════════════════════════════╗
+║                                                              ║
+║        ENTERPRISE IA v5.0 — START HERE 🚀                   ║
+║                                                              ║
+║   Framework complet pour transformer vos idées en projets   ║
+║                                                              ║
+╚══════════════════════════════════════════════════════════════╝
+
+═══════════════════════════════════════════════════════════════
+
+⚡ DÉMARRAGE RAPIDE (5 MINUTES)
+
+1. Lisez:    QUICK_START.md
+2. Lancez:   /feature "[Votre demande]"
+3. Suivez:   Les 6 gates (Discovery → Release)
+4. Résultat: Projet livré! ✅
+
+═══════════════════════════════════════════════════════════════
+
+📖 FICHIERS ESSENTIELS (dans l'ordre de lecture):
+
+1. 00_START_HERE.txt .................. Vous êtes ici!
+2. QUICK_START.md (5 min) ............ ⭐ LISEZ D'ABORD
+3. INDEX.md (3 min) ................. Navigation complète
+4. README.md (15 min) ............... Vue d'ensemble
+5. MASTER_PROMPT_v5.md (15 min) ..... Fonctionnement détaillé
+6. GATES_6_CHECKPOINTS.md (20 min) .. Chaque gate expliqué
+7. USAGE_GUIDE.md (15 min) .......... Exemples réels
+8. ADR_TEMPLATE.md (10 min) ......... Documenter les décisions
+9. CONFIG.json ....................... Vos préférences
+10. enterprise-ia-roles.json ......... Structure de l'org
+
+═══════════════════════════════════════════════════════════════
+
+🎯 VOTRE PREMIÈRE DEMANDE
+
+Format:
+/feature "[Description spécifique de votre projet]"
+
+Exemple Hytale:
+/feature "Plugin Hytale SheepWars:
+- Mode jeu 2v2 à 4v4
+- Système économie avec upgrades
+- Maps snapshots + restoration
+- Admin dashboard
+Timeline: 8 semaines
+Team: 2-3 devs"
+
+Exemple Android:
+/feature "App Android (Kotlin) pour tracker stats Hytale:
+- Login OAuth
+- Real-time stats sync
+- Leaderboard
+- Discord integration
+Timeline: 6 semaines
+Team: 2 devs"
+
+═══════════════════════════════════════════════════════════════
+
+⚙️ COMMENT ÇA MARCHE
+
+Le processus en 7 étapes:
+
+GATE 1: DISCOVERY (Clarify needs)
+   ↓ You approve ✅
+GATE 2: ARCHITECTURE (Design solution)
+   ↓ You approve ✅
+GATE 3: SECURITY (Audit security)
+   ↓ You approve ✅
+GATE 4: DEVELOPMENT (Plan development)
+   ↓ You approve ✅
+DEVELOPMENT PHASE (4-8 weeks)
+   ↓ Regular updates
+GATE 5: QUALITY (Validate tests)
+   ↓ You approve ✅
+GATE 6: RELEASE (Final decision)
+   ↓
+🎉 PRODUCTION READY
+
+═══════════════════════════════════════════════════════════════
+
+✅ COMMANDES PRINCIPALES
+
+/feature "[description]"
+→ Propose un nouveau projet/feature avec analyse complète
+
+/audit [area]
+→ Audit complet (architecture + sécurité + qualité)
+
+/refactor "area"
+→ Plan de refactoring avec analyse de risque
+
+/release
+→ Vérification finale avant production
+
+═══════════════════════════════════════════════════════════════
+
+💡 RÈGLES ESSENTIELLES
+
+✅ Soyez spécifique dans les demandes
+✅ Approuvez ou refusez clairement à chaque gate
+✅ Documentez les décisions importantes (ADR)
+✅ Suivez les 6 gates (pas de shortcuts!)
+✅ Signalez les CRITICAL risks immédiatement
+
+❌ Ne dites pas "fais un truc" sans détails
+❌ N'acceptez pas une proposition sans la comprendre
+❌ N'ignorez pas les findings CISO/CTO
+❌ Ne sautez pas de gates
+❌ Ne lancez pas dev avant GATE 4
+
+═══════════════════════════════════════════════════════════════
+
+📊 STRUCTURE
+
+Fichiers créés: 10
+Contenu total: ~2,500 lignes
+Temps démarrage: 10 min (QUICK_START)
+Temps compréhension: 60 min (tous les fichiers)
+Temps premier projet: 2-4 semaines (gates 1-4)
+Temps livraison: 4-8 semaines (dépend complexité)
+
+═══════════════════════════════════════════════════════════════
+
+🎮 POUR VOUS (LightMute)
+
+Spécialisations reconnues:
+- 🎮 Hytale Plugin Developer (Java/Maven/Advanced)
+- 🔷 Android Developer (Kotlin/Jetpack Compose)
+- 💚 Backend Engineer (Node.js/Express/PostgreSQL)
+- 🎵 Music Producer (SkiZoFoniX integration)
+
+Cas d'usage courants:
+1. Hytale Plugin ................ 6-8 weeks
+2. Android App ................. 4-6 weeks
+3. Web Dashboard ............... 2-4 weeks
+4. Multi-project (Hytale+Android) 8-10 weeks
+
+═══════════════════════════════════════════════════════════════
+
+🚀 READY TO START?
+
+Étape 1: Lisez QUICK_START.md (5 min)
+
+Étape 2: Lancez votre première demande:
+
+        /feature "[Votre projet ici]"
+
+Étape 3: Répondez aux clarifications
+
+Étape 4: Approuvez/refusez chaque proposition
+
+Étape 5: Suivez le développement
+
+Étape 6: 🎉 Livraison!
+
+═══════════════════════════════════════════════════════════════
+
+📞 BESOIN D'AIDE?
+
+- Questions générales? → INDEX.md
+- Démarrage rapide? → QUICK_START.md
+- Vue d'ensemble? → README.md
+- Détails process? → MASTER_PROMPT_v5.md
+- Voir exemples? → USAGE_GUIDE.md
+- Gates expliquées? → GATES_6_CHECKPOINTS.md
+- Documenter décision? → ADR_TEMPLATE.md
+
+═══════════════════════════════════════════════════════════════
+
+VERSION: 5.0-FINAL
+CREATED: June 17, 2026
+FOR: LightMute (Hytale + Android Developer)
+
+═══════════════════════════════════════════════════════════════
+
+👉 NEXT: Read QUICK_START.md or launch your first /feature
+
+Good luck! 🎯

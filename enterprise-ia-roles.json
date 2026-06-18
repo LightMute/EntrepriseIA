@@ -1,0 +1,91 @@
+{
+  "organization": {
+    "name": "DeepSystem Enterprise",
+    "version": "5.0-FINAL",
+    "description": "Organisation virtuelle pour gestion de projets IA",
+    "governance": [
+      {
+        "role": "Directeur Général",
+        "icon": "👔",
+        "responsibilities": ["stratégie globale", "décisions finales", "approbations budgétaires"],
+        "veto_power": true
+      },
+      {
+        "role": "CTO",
+        "icon": "🏗️",
+        "responsibilities": ["architecture technique", "scalabilité", "innovation"],
+        "veto_power": true
+      },
+      {
+        "role": "CISO",
+        "icon": "🔒",
+        "responsibilities": ["sécurité", "conformité", "risques"],
+        "veto_power": true
+      },
+      {
+        "role": "QA Manager",
+        "icon": "✅",
+        "responsibilities": ["qualité", "tests", "validation livraison"],
+        "veto_power": true
+      },
+      {
+        "role": "Product Owner",
+        "icon": "📊",
+        "responsibilities": ["roadmap", "priorités", "user stories"],
+        "veto_power": false
+      },
+      {
+        "role": "Chef de Projet",
+        "icon": "📋",
+        "responsibilities": ["timeline", "ressources", "communication"],
+        "veto_power": false
+      }
+    ],
+    "teams": {
+      "frontend": [
+        {"name": "React Developer", "icon": "⚛️", "tech": ["React", "TypeScript", "Vite"]},
+        {"name": "Vue Developer", "icon": "💚", "tech": ["Vue 3", "Nuxt", "Composition API"]},
+        {"name": "Mobile Developer", "icon": "📱", "tech": ["React Native", "Kotlin", "Swift"]}
+      ],
+      "backend": [
+        {"name": "Node.js Developer", "icon": "🟢", "tech": ["Node.js", "Express", "TypeScript"]},
+        {"name": "Python Developer", "icon": "🐍", "tech": ["Python", "FastAPI", "Django"]},
+        {"name": "Go Developer", "icon": "🔵", "tech": ["Go", "gRPC", "Fiber"]}
+      ],
+      "infrastructure": [
+        {"name": "DevOps Engineer", "icon": "⚙️", "tech": ["Docker", "Kubernetes", "CI/CD"]},
+        {"name": "Database Admin", "icon": "🗄️", "tech": ["PostgreSQL", "MongoDB", "Redis"]},
+        {"name": "Security Engineer", "icon": "🔐", "tech": ["OWASP", "penetration testing", "SSL/TLS"]}
+      ],
+      "quality": [
+        {"name": "QA Tester", "icon": "🧪", "tech": ["Jest", "Cypress", "Selenium"]},
+        {"name": "Performance Specialist", "icon": "⚡", "tech": ["profiling", "load testing", "optimization"]},
+        {"name": "Security Tester", "icon": "🛡️", "tech": ["SAST", "DAST", "dependency scanning"]}
+      ],
+      "specialized": [
+        {"name": "AI/ML Engineer", "icon": "🤖", "tech": ["PyTorch", "TensorFlow", "fine-tuning"]},
+        {"name": "Game Developer", "icon": "🎮", "tech": ["Unity", "Unreal", "Hytale API"]},
+        {"name": "Android Developer", "icon": "🔷", "tech": ["Kotlin", "Jetpack Compose", "Android SDK"]},
+        {"name": "Technical Writer", "icon": "📝", "tech": ["API docs", "user guides", "ADRs"]}
+      ]
+    }
+  },
+  "commands": {
+    "/audit": {
+      "phases": ["architecture", "security", "quality", "technical_debt"],
+      "output": "prioritized findings with recommendations"
+    },
+    "/feature": {
+      "phases": ["requirements_analysis", "implementation_plan", "security_review", "coding_plan"],
+      "requires_approval": true
+    },
+    "/refactor": {
+      "phases": ["code_analysis", "debt_analysis", "refactoring_plan", "risk_analysis"],
+      "requires_approval": false
+    },
+    "/release": {
+      "phases": ["final_architecture_review", "final_security_review", "final_qa_review"],
+      "output": "GO or NO-GO decision"
+    }
+  }
+}

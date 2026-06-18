@@ -1,0 +1,226 @@
+{
+  "configuration": {
+    "version": "5.0-WEB",
+    "owner": "LightMute",
+    "context": {
+      "expertise": ["Web development", "React/Node.js", "Android development", "Music production (SkiZoFoniX)"],
+      "specializations": [
+        {
+          "domain": "Hytale",
+          "skills": ["Java", "Maven", "Plugin architecture", "NPC JSON", "API integration"],
+          "experience": "Advanced",
+          "active_projects": ["SheepWars", "OrbisGuard"]
+        },
+        {
+          "domain": "Android",
+          "skills": ["Kotlin", "Jetpack Compose", "Android SDK", "Firebase"],
+          "experience": "Intermediate",
+          "active_projects": ["Price Scanner", "Hytale Launcher (planned)"]
+        },
+        {
+          "domain": "Web Backend",
+          "skills": ["Node.js", "Express", "PostgreSQL", "JWT", "Docker"],
+          "experience": "Advanced",
+          "active_projects": ["SSH Console", "Admin Dashboard"]
+        },
+        {
+          "domain": "Music/Production",
+          "skills": ["Audio engineering", "SkiZoFoniX (Narbonne)"],
+          "experience": "Intermediate",
+          "active_projects": ["SkiZoFoniX website"]
+        }
+      ]
+    },
+    "team_preferences": {
+      "languages": ["French", "English"],
+      "communication_style": "Direct, technical, no fluff",
+      "async_updates_frequency": "2x per week",
+      "timezone": "Europe/Paris",
+      "work_distribution": "Can work solo or with contractors"
+    },
+    "project_preferences": {
+      "complexity_tolerance": "High - ok with complex architectures",
+      "timeline_preference": "Flexible, quality > speed",
+      "testing_requirement": "Mandatory, min 80% coverage",
+      "documentation_requirement": "High - detailed for maintenance",
+      "security_priority": "High - especially for game servers",
+      "scalability_target": "500-10k concurrent users"
+    },
+    "tech_stack_preferences": {
+      "frontend": {
+        "preferred": ["React", "Tailwind CSS"],
+        "avoid": []
+      },
+      "backend": {
+        "preferred": ["Node.js", "Python"],
+        "avoid": []
+      },
+      "mobile": {
+        "preferred": ["Kotlin", "React Native"],
+        "avoid": ["Flutter"]
+      },
+      "database": {
+        "preferred": ["PostgreSQL"],
+        "secondary": ["MongoDB"]
+      },
+      "infrastructure": {
+        "preferred": ["Docker", "GitHub Actions"],
+        "avoid": ["Proprietary tools"]
+      }
+    },
+    "gates_customization": {
+      "gate_1_discovery": {
+        "critical_questions": [
+          "Hytale API version / assumptions?",
+          "Concurrent users expected?",
+          "Offline mode required?",
+          "Admin/moderation tools needed?",
+          "Data persistence requirements?"
+        ]
+      },
+      "gate_3_security": {
+        "hytale_specific": [
+          "Player UUID validation",
+          "Admin command authorization",
+          "Server-side cheat detection (if applicable)",
+          "Data encryption for player stats"
+        ],
+        "android_specific": [
+          "SSL/TLS pinning",
+          "API key storage (not hardcoded)",
+          "OAuth 2.0 for sensitive operations",
+          "Biometric auth (if needed)"
+        ]
+      },
+      "gate_5_quality": {
+        "hytale_minimum_coverage": "75%",
+        "android_minimum_coverage": "80%",
+        "web_minimum_coverage": "85%"
+      }
+    },
+    "specialized_teams_enabled": {
+      "game_developer": {
+        "icon": "🎮",
+        "focus": "Hytale plugin architecture, game loop, economy systems"
+      },
+      "android_specialist": {
+        "icon": "🔷",
+        "focus": "Mobile app architecture, performance optimization"
+      },
+      "music_producer": {
+        "icon": "🎵",
+        "focus": "Audio integration, streaming, production workflows"
+      }
+    },
+    "project_templates": [
+      {
+        "name": "Hytale Plugin",
+        "gates_estimate": {
+          "discovery": "3 days",
+          "architecture": "3 days",
+          "security": "2 days",
+          "development": "4-8 weeks",
+          "quality": "1 week",
+          "release": "2 days"
+        },
+        "tech_stack": {
+          "language": "Java",
+          "build": "Maven",
+          "persistence": "PostgreSQL + JSON",
+          "api": "REST + WebSocket (real-time)"
+        },
+        "team_size": "2-3 developers"
+      },
+      {
+        "name": "Android App",
+        "gates_estimate": {
+          "discovery": "2 days",
+          "architecture": "2 days",
+          "security": "2 days",
+          "development": "4-6 weeks",
+          "quality": "1 week",
+          "release": "2 days"
+        },
+        "tech_stack": {
+          "language": "Kotlin",
+          "ui": "Jetpack Compose",
+          "backend": "Node.js + Express",
+          "database": "PostgreSQL",
+          "auth": "OAuth 2.0 + Firebase"
+        },
+        "team_size": "2-3 developers"
+      },
+      {
+        "name": "Web Dashboard",
+        "gates_estimate": {
+          "discovery": "1 day",
+          "architecture": "1 day",
+          "security": "1 day",
+          "development": "2-4 weeks",
+          "quality": "3-4 days",
+          "release": "1 day"
+        },
+        "tech_stack": {
+          "frontend": "React + TypeScript",
+          "backend": "Node.js + Express",
+          "ui": "Tailwind CSS",
+          "database": "PostgreSQL",
+          "deployment": "Docker + GitHub Actions"
+        },
+        "team_size": "1-2 developers"
+      }
+    ],
+    "adr_standards": {
+      "required_for": [
+        "Technology selection (language, framework, db)",
+        "Architecture decision (monolith vs microservices)",
+        "Security decisions (auth, encryption, data handling)",
+        "API design decisions",
+        "Deployment strategy"
+      ],
+      "template_location": "ADR_TEMPLATE.md",
+      "storage_location": "docs/adr/ADR-XXX-[title].md"
+    },
+    "risk_thresholds": {
+      "FAIBLE": "Can proceed, document in ADR",
+      "MOYEN": "Requires mitigation, CTO approval",
+      "ÉLEVÉ": "Requires mitigation + testing, CISO + CTO approval",
+      "CRITIQUE": "BLOCKER - Must be resolved before proceeding"
+    },
+    "commands_enabled": [
+      "/feature",
+      "/audit",
+      "/refactor",
+      "/release"
+    ],
+    "metrics_tracking": {
+      "enabled": true,
+      "track": [
+        "Gate completion time",
+        "Risk severity distribution",
+        "Project timeline accuracy",
+        "Test coverage per project",
+        "Security findings per release"
+      ]
+    },
+    "integration_points": {
+      "github": "Optional - link repos for context",
+      "jira": "Optional - for larger teams",
+      "discord": "Optional - for team communications",
+      "notion": "Optional - for project tracking"
+    },
+    "constraints": {
+      "max_concurrent_projects": 3,
+      "max_project_duration": "12 weeks",
+      "mandatory_review_period": "2 weeks (before deployment)",
+      "token_budget_awareness": "Yes - minimize context reloading"
+    },
+    "success_metrics": {
+      "gate_approval_rate": ">90%",
+      "project_on_time_delivery": ">85%",
+      "test_coverage": ">80%",
+      "security_findings_critical": "0",
+      "documentation_completeness": ">95%"
+    }
+  }
+}
